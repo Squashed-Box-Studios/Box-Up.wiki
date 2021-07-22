@@ -14,3 +14,6 @@ added timing feature
 added sound effects
 added icon
 added extra graphics
+
+Update 1.21
+improved sound effects
